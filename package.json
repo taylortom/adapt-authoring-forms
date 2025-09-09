@@ -1,10 +1,15 @@
 {
-  "name": "adapt-authoring-uimoduletemplate",
+  "name": "adapt-authoring-forms",
   "version": "1.0.0",
-  "description": "Template module for creating UI plugins",
-  "homepage": "https://github.com/taylortom/adapt-authoring-uiplugintemplate",
+  "description": "React form support for adapt-authoring",
+  "homepage": "https://github.com/taylortom/adapt-authoring-forms",
   "main": "index.js",
   "dependencies": {
-    "adapt-authoring-core": "git+https://github.com/adapt-security/adapt-authoring-core.git"
+    "adapt-authoring-core": "git+https://github.com/adapt-security/adapt-authoring-core.git",
+    "@rjsf/core": "^5.24.13"
+  },
+  "peerDependencies": {
+    "adapt-authoring-jsonschema": "git+https://github.com/adapt-security/adapt-authoring-jsonschema.git",
+    "adapt-authoring-ui": "git+https://github.com/adapt-security/adapt-authoring-ui.git"
   }
 }
